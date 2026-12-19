@@ -43,7 +43,7 @@ src/styles.css    Handshake-matched styles and the phone layout
 
 ## How I worked with AI
 
-**Tools:** Claude (Anthropic) for researching student complaints, writing the code, and drafting this README.
+**Tools:** Claude (Anthropic) for researching student complaints and writing the code.
 
 **My rules when working with an agent:**
 - Plan first, code second: the agent says what it will build before writing code.
